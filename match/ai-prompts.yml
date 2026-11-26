@@ -1,0 +1,25 @@
+matches:
+
+  # BoodleBox Summary
+  - trigger: ";bbsummary"
+    form: |
+          Summarize [[title]] by [[author]] for an upper-level [[course]] course. Include:
+          1. A structured summary of the main argument with sections.
+          2. A table of major objections TO the author's position, with sources.
+          3. A table of objections that SUPPORT the author's position.
+          4. 10 discussion questions at three levels: interpretive, evaluative, and broader implications.
+          Assume students have read the primary text.
+          Format results in Emacs Org mode.
+
+  # Claude Multiple Choice
+  - trigger: ";claudemc"
+    form: |
+          Generate [[number]] multiple choice questions from this material in Emacs Org mode format. Number the questions, and indent answers with 3 spaces followed by a number and closing parenthesis (e.g. `1)`). No blank lines anywhere. Place an asterisk immediately at the end of each correct answer with no space before it.
+    form_fields:
+      number:
+        default: "10"
+          
+          
+          
+          
+  
