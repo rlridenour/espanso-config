@@ -1,0 +1,57 @@
+matches:
+
+  # Dates
+
+  # 20261127
+  - trigger: ";dds"
+    replace: "{{datestamp}}"
+    vars:
+      - name: datestamp
+        type: date
+        params:
+          format: "%Y%m%d"
+
+  # 20261127T053550
+  - trigger: ";dts"
+    replace: "{{datetimestamp}}"
+    vars:
+      - name: datetimestamp
+        type: date
+        params:
+          format: "%Y%m%dT%H%M%S"
+
+  # November 27, 2026
+  - trigger: ";date"
+    replace: "{{datelong}}"
+    vars:
+      - name: datelong
+        type: date
+        params:
+          format: "%B %e, %Y"
+
+  # 05:30
+  - trigger: ";now"
+    replace: "{{mytime}}"
+    vars:
+      - name: mytime
+        type: date
+        params:
+          format: "%H:%M"
+
+  # 11-27-2026
+  - trigger: ";dd-"
+    replace: "{{datehyphen}}"
+    vars:
+      - name: datehyphen
+        type: date
+        params:
+          format: "%m-%d-%Y"
+
+  # 11/27/2026
+  - trigger: ";dd/"
+    replace: "{{dateslash}}"
+    vars:
+      - name: dateslash
+        type: date
+        params:
+          format: "%m/%d/%Y"

@@ -1,0 +1,21 @@
+matches:
+
+  # Meal Plan
+  - trigger: ";mealplan"
+    replace: |
+             I authorize a payroll deduction of $145 effective immediately for purchase of a meal plan.
+             
+             OBU ID: 0220788
+             
+             Thank you,
+
+  # Curriculum Committee Email
+  - trigger: ";ccmail"
+    replace: "Nathan Malmberg <Nathan.Malmberg@okbu.edu>; Karen Longest <Karen.Longest@okbu.edu>; Rachel Wallace <rachel.wallace@okbu.edu>; Jeffrey Hogan <jeffrey.hogan@okbu.edu>; Rebecca Farley <rebecca.farley@okbu.edu>; Joshua Brunet <joshua.brunet@okbu.edu>; Mark Franklin <mark.franklin@okbu.edu>; John Dement <john.dement@okbu.edu>; David Greenwell <David.Greenwell@okbu.edu>; Joan Klerekoper <joan.klerekoper@okbu.edu>; Sarah Marsh <Sarah.Marsh@okbu.edu>; Larinee Dennis <larinee.dennis@okbu.edu>; Jeremy Wallace <jeremy.wallace@okbu.edu>; Micah Meek <Micah.Meek@okbu.edu>; Jeff Paul <jeff.paul@okbu.edu>; Anna Pumphrey <Anna.Pumphrey@okbu.edu>"
+
+  # Promotion Comments
+  - trigger: ";promo"
+    replace: "Teaching evaluations are excellent."
+
+  - trigger: ";promo"
+    replace: "Candidate engages in good professional development activities."

@@ -1,0 +1,57 @@
+global_vars:
+  - name: firstname
+    type: echo
+    params:
+      echo: Randall
+
+  - name: nickname
+    type: echo
+    params:
+      echo: Randy
+
+  - name: lastname
+    type: echo
+    params:
+      echo: Ridenour
+
+  - name: middleinitial
+    type: echo
+    params:
+      echo: L.
+
+  - name: fullname
+    type: echo
+    params:
+      echo: "{{firstname}} {{middleinitial}} {{lastname}}"
+
+  - name: shortname
+    type: echo
+    params:
+      echo: "{{nickname}} {{lastname}}"
+
+matches:
+
+  # Randall L. Ridenour
+  - trigger: ";rlr"
+    replace: "{{fullname}}"
+
+  # Randy Ridenour
+  - trigger: ";rr"
+    replace: "{{shortname}}"
+
+  # Addresses
+  - trigger: ";addrh"
+    replace: |
+              Randy Ridenour
+              1613 Central Pkwy
+              Norman, Oklahoma 73071
+          
+  - trigger: ";addro"
+    replace: |
+              Randy Ridenour, PhD
+              Professor of Philosophy
+              Hobbs School of Theology and Ministry
+              Oklahoma Baptist University
+              220 Montgomery Hall
+              500 W. University Street
+              Shawnee, Oklahoma 74804
